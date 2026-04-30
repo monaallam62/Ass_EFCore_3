@@ -14,5 +14,6 @@ namespace EFCore_3.Models
         public string Logo { get; set; }
 
         public Organizer Organizers { get; set; }
+
     }
 }
